@@ -1,1 +1,1 @@
-https://warriors-caroline-magnet-portfolio.trycloudflare.com
+https://api.trycloudflare.com
